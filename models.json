@@ -1,0 +1,4033 @@
+[
+  {
+    "source": "cerebras",
+    "api_name": "zai-glm-4.7",
+    "slug": "zai-glm-4.7",
+    "name": "Z.ai GLM 4.7",
+    "provider": "Z.ai",
+    "quantization": "FP16/8",
+    "context_length": 131072,
+    "free": false,
+    "deprecated": false,
+    "url": "https://inference-docs.cerebras.ai/models/zai-glm-4.7"
+  },
+  {
+    "source": "cerebras",
+    "api_name": "gemma-4-31b",
+    "slug": "gemma-4-31b",
+    "name": "Gemma 4 31B",
+    "provider": "Google",
+    "parameters": "31B",
+    "context_length": 131072,
+    "tags": [
+      "vision"
+    ],
+    "free": false,
+    "deprecated": false,
+    "url": "https://inference-docs.cerebras.ai/models/gemma-4-31b"
+  },
+  {
+    "source": "cerebras",
+    "api_name": "gpt-oss-120b",
+    "slug": "gpt-oss-120b",
+    "name": "OpenAI GPT OSS",
+    "provider": "OpenAI",
+    "parameters": "120B",
+    "quantization": "FP16/8",
+    "context_length": 131072,
+    "free": false,
+    "deprecated": false,
+    "url": "https://inference-docs.cerebras.ai/models/gpt-oss-120b"
+  },
+  {
+    "source": "cohere",
+    "api_name": "command-a-plus-05-2026",
+    "slug": "command-a-plus-05-2026",
+    "name": "command-a-plus-05-2026",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#command-a-plus-05-2026"
+  },
+  {
+    "source": "cohere",
+    "api_name": "command-a-03-2025",
+    "slug": "command-a-03-2025",
+    "name": "command-a-03-2025",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#command-a-03-2025"
+  },
+  {
+    "source": "cohere",
+    "api_name": "command-r7b-12-2024",
+    "slug": "command-r7b-12-2024",
+    "name": "command-r7b-12-2024",
+    "provider": "cohere",
+    "parameters": "7B",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#command-r7b-12-2024"
+  },
+  {
+    "source": "cohere",
+    "api_name": "command-a-translate-08-2025",
+    "slug": "command-a-translate-08-2025",
+    "name": "command-a-translate-08-2025",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#command-a-translate-08-2025"
+  },
+  {
+    "source": "cohere",
+    "api_name": "command-a-reasoning-08-2025",
+    "slug": "command-a-reasoning-08-2025",
+    "name": "command-a-reasoning-08-2025",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#command-a-reasoning-08-2025"
+  },
+  {
+    "source": "cohere",
+    "api_name": "command-a-vision-07-2025",
+    "slug": "command-a-vision-07-2025",
+    "name": "command-a-vision-07-2025",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#command-a-vision-07-2025"
+  },
+  {
+    "source": "cohere",
+    "api_name": "command-r-08-2024",
+    "slug": "command-r-08-2024",
+    "name": "command-r-08-2024",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#command-r-08-2024"
+  },
+  {
+    "source": "cohere",
+    "api_name": "command-r-plus-08-2024",
+    "slug": "command-r-plus-08-2024",
+    "name": "command-r-plus-08-2024",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#command-r-plus-08-2024"
+  },
+  {
+    "source": "cohere",
+    "api_name": "command-r-plus",
+    "slug": "command-r-plus",
+    "name": "command-r-plus",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#command-r-plus"
+  },
+  {
+    "source": "cohere",
+    "api_name": "command-r",
+    "slug": "command-r",
+    "name": "command-r",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#command-r"
+  },
+  {
+    "source": "cohere",
+    "api_name": "command-nightly",
+    "slug": "command-nightly",
+    "name": "command-nightly",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#command-nightly"
+  },
+  {
+    "source": "cohere",
+    "api_name": "command-light",
+    "slug": "command-light",
+    "name": "command-light",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#command-light"
+  },
+  {
+    "source": "cohere",
+    "api_name": "command-light-nightly",
+    "slug": "command-light-nightly",
+    "name": "command-light-nightly",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#command-light-nightly"
+  },
+  {
+    "source": "cohere",
+    "api_name": "embed-v4.0",
+    "slug": "embed-v4-0",
+    "name": "embed-v4.0",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#embed-v4-0"
+  },
+  {
+    "source": "cohere",
+    "api_name": "embed-english-v3.0",
+    "slug": "embed-english-v3-0",
+    "name": "embed-english-v3.0",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#embed-english-v3-0"
+  },
+  {
+    "source": "cohere",
+    "api_name": "embed-english-light-v3.0",
+    "slug": "embed-english-light-v3-0",
+    "name": "embed-english-light-v3.0",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#embed-english-light-v3-0"
+  },
+  {
+    "source": "cohere",
+    "api_name": "embed-multilingual-v3.0",
+    "slug": "embed-multilingual-v3-0",
+    "name": "embed-multilingual-v3.0",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#embed-multilingual-v3-0"
+  },
+  {
+    "source": "cohere",
+    "api_name": "embed-multilingual-light-v3.0",
+    "slug": "embed-multilingual-light-v3-0",
+    "name": "embed-multilingual-light-v3.0",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#embed-multilingual-light-v3-0"
+  },
+  {
+    "source": "cohere",
+    "api_name": "embed-english-v2.0",
+    "slug": "embed-english-v2-0",
+    "name": "embed-english-v2.0",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#embed-english-v2-0"
+  },
+  {
+    "source": "cohere",
+    "api_name": "embed-english-light-v2.0",
+    "slug": "embed-english-light-v2-0",
+    "name": "embed-english-light-v2.0",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#embed-english-light-v2-0"
+  },
+  {
+    "source": "cohere",
+    "api_name": "embed-multilingual-v2.0",
+    "slug": "embed-multilingual-v2-0",
+    "name": "embed-multilingual-v2.0",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#embed-multilingual-v2-0"
+  },
+  {
+    "source": "cohere",
+    "api_name": "rerank-v4.0-pro",
+    "slug": "rerank-v4-0-pro",
+    "name": "rerank-v4.0-pro",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#rerank-v4-0-pro"
+  },
+  {
+    "source": "cohere",
+    "api_name": "rerank-v4.0-fast",
+    "slug": "rerank-v4-0-fast",
+    "name": "rerank-v4.0-fast",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#rerank-v4-0-fast"
+  },
+  {
+    "source": "cohere",
+    "api_name": "rerank-v3.5",
+    "slug": "rerank-v3-5",
+    "name": "rerank-v3.5",
+    "provider": "cohere",
+    "context_length": 4096,
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#rerank-v3-5"
+  },
+  {
+    "source": "cohere",
+    "api_name": "rerank-english-v3.0",
+    "slug": "rerank-english-v3-0",
+    "name": "rerank-english-v3.0",
+    "provider": "cohere",
+    "context_length": 4096,
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#rerank-english-v3-0"
+  },
+  {
+    "source": "cohere",
+    "api_name": "rerank-multilingual-v3.0",
+    "slug": "rerank-multilingual-v3-0",
+    "name": "rerank-multilingual-v3.0",
+    "provider": "cohere",
+    "context_length": 4096,
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#rerank-multilingual-v3-0"
+  },
+  {
+    "source": "cohere",
+    "api_name": "cohere-transcribe-03-2026",
+    "slug": "cohere-transcribe-03-2026",
+    "name": "cohere-transcribe-03-2026",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#cohere-transcribe-03-2026"
+  },
+  {
+    "source": "cohere",
+    "api_name": "tiny-aya-global",
+    "slug": "tiny-aya-global",
+    "name": "tiny-aya-global",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#tiny-aya-global"
+  },
+  {
+    "source": "cohere",
+    "api_name": "tiny-aya-earth",
+    "slug": "tiny-aya-earth",
+    "name": "tiny-aya-earth",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#tiny-aya-earth"
+  },
+  {
+    "source": "cohere",
+    "api_name": "tiny-aya-fire",
+    "slug": "tiny-aya-fire",
+    "name": "tiny-aya-fire",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#tiny-aya-fire"
+  },
+  {
+    "source": "cohere",
+    "api_name": "tiny-aya-water",
+    "slug": "tiny-aya-water",
+    "name": "tiny-aya-water",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#tiny-aya-water"
+  },
+  {
+    "source": "cohere",
+    "api_name": "c4ai-aya-expanse-32b",
+    "slug": "c4ai-aya-expanse-32b",
+    "name": "c4ai-aya-expanse-32b",
+    "provider": "cohere",
+    "parameters": "32B",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#c4ai-aya-expanse-32b"
+  },
+  {
+    "source": "cohere",
+    "api_name": "c4ai-aya-vision-32b",
+    "slug": "c4ai-aya-vision-32b",
+    "name": "c4ai-aya-vision-32b",
+    "provider": "cohere",
+    "parameters": "32B",
+    "free": true,
+    "url": "https://docs.cohere.com/docs/models#c4ai-aya-vision-32b"
+  },
+  {
+    "source": "kilo",
+    "api_name": "stepfun/step-3.7-flash:free",
+    "slug": "stepfun/step-3.7-flash",
+    "name": "StepFun: Step 3.7 Flash (free)",
+    "provider": "stepfun",
+    "free": true,
+    "url": "https://kilo.ai/docs/gateway/models-and-providers#stepfun/step-3.7-flash"
+  },
+  {
+    "source": "kilo",
+    "api_name": "inclusionai/ling-3.0-flash:free",
+    "slug": "inclusionai/ling-3.0-flash",
+    "name": "Ling-3.0-flash (free)",
+    "provider": "inclusionai",
+    "free": true,
+    "url": "https://kilo.ai/docs/gateway/models-and-providers#inclusionai/ling-3.0-flash"
+  },
+  {
+    "source": "kilo",
+    "api_name": "poolside/laguna-s-2.1:free",
+    "slug": "poolside/laguna-s-2.1",
+    "name": "Poolside: Laguna S 2.1 (free)",
+    "provider": "poolside",
+    "free": true,
+    "url": "https://kilo.ai/docs/gateway/models-and-providers#poolside/laguna-s-2.1"
+  },
+  {
+    "source": "kilo",
+    "api_name": "poolside/laguna-xs-2.1:free",
+    "slug": "poolside/laguna-xs-2.1",
+    "name": "Poolside: Laguna XS 2.1 (free)",
+    "provider": "poolside",
+    "free": true,
+    "url": "https://kilo.ai/docs/gateway/models-and-providers#poolside/laguna-xs-2.1"
+  },
+  {
+    "source": "kilo",
+    "api_name": "cohere/north-mini-code:free",
+    "slug": "cohere/north-mini-code",
+    "name": "Cohere: North Mini Code (free)",
+    "provider": "cohere",
+    "free": true,
+    "url": "https://kilo.ai/docs/gateway/models-and-providers#cohere/north-mini-code"
+  },
+  {
+    "source": "kilo",
+    "api_name": "nvidia/nemotron-3.5-content-safety:free",
+    "slug": "nvidia/nemotron-3.5-content-safety",
+    "name": "NVIDIA: Nemotron 3.5 Content Safety (free)",
+    "provider": "nvidia",
+    "free": true,
+    "url": "https://kilo.ai/docs/gateway/models-and-providers#nvidia/nemotron-3.5-content-safety"
+  },
+  {
+    "source": "kilo",
+    "api_name": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "slug": "nvidia/nemotron-3-ultra-550b-a55b",
+    "name": "NVIDIA: Nemotron 3 Ultra (free)",
+    "provider": "nvidia",
+    "parameters": "55B",
+    "free": true,
+    "url": "https://kilo.ai/docs/gateway/models-and-providers#nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+    "source": "kilo",
+    "api_name": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "slug": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+    "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+    "provider": "nvidia",
+    "parameters": "30B",
+    "free": true,
+    "url": "https://kilo.ai/docs/gateway/models-and-providers#nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  {
+    "source": "kilo",
+    "api_name": "nvidia/nemotron-3-super-120b-a12b:free",
+    "slug": "nvidia/nemotron-3-super-120b-a12b",
+    "name": "NVIDIA: Nemotron 3 Super (free)",
+    "provider": "nvidia",
+    "parameters": "120B",
+    "free": true,
+    "url": "https://kilo.ai/docs/gateway/models-and-providers#nvidia/nemotron-3-super-120b-a12b"
+  },
+  {
+    "source": "llm7",
+    "api_name": "codestral-latest",
+    "slug": "codestral-latest",
+    "name": "codestral-latest",
+    "provider": "codestral",
+    "context_length": 32000,
+    "tags": [
+      "turbo"
+    ],
+    "free": true,
+    "url": "https://docs.llm7.io/guides/models#codestral-latest"
+  },
+  {
+    "source": "llm7",
+    "api_name": "gpt-oss:20b",
+    "slug": "gpt-oss:20b",
+    "name": "gpt-oss:20b",
+    "provider": "gpt",
+    "parameters": "20B",
+    "context_length": 128000,
+    "tags": [
+      "turbo"
+    ],
+    "free": true,
+    "url": "https://docs.llm7.io/guides/models#gpt-oss:20b"
+  },
+  {
+    "source": "llm7",
+    "api_name": "meta-Llama-3.1-8B-Instruct-Turbo",
+    "slug": "meta-Llama-3.1-8B-Instruct-Turbo",
+    "name": "meta-Llama-3.1-8B-Instruct-Turbo",
+    "provider": "meta",
+    "parameters": "8B",
+    "context_length": 128000,
+    "tags": [
+      "turbo"
+    ],
+    "free": true,
+    "url": "https://docs.llm7.io/guides/models#meta-Llama-3.1-8B-Instruct-Turbo"
+  },
+  {
+    "source": "llm7",
+    "api_name": "minimax-m2.7",
+    "slug": "minimax-m2.7",
+    "name": "minimax-m2.7",
+    "provider": "minimax",
+    "context_length": 180000,
+    "tags": [
+      "turbo"
+    ],
+    "free": true,
+    "url": "https://docs.llm7.io/guides/models#minimax-m2.7"
+  },
+  {
+    "source": "llm7",
+    "api_name": "mistral-Nemo-Instruct-2407",
+    "slug": "mistral-Nemo-Instruct-2407",
+    "name": "mistral-Nemo-Instruct-2407",
+    "provider": "mistral",
+    "context_length": 128000,
+    "tags": [
+      "turbo"
+    ],
+    "free": true,
+    "url": "https://docs.llm7.io/guides/models#mistral-Nemo-Instruct-2407"
+  },
+  {
+    "source": "mistral",
+    "api_name": "mistral-large-latest",
+    "slug": "mistral-large-latest",
+    "name": "Mistral Large",
+    "provider": "Mistral",
+    "tags": [
+      "open"
+    ],
+    "free": true,
+    "url": "https://mistral.ai/models/"
+  },
+  {
+    "source": "mistral",
+    "api_name": "mistral-small-latest",
+    "slug": "mistral-small-latest",
+    "name": "Mistral Small",
+    "provider": "Mistral",
+    "tags": [
+      "open"
+    ],
+    "free": true,
+    "url": "https://mistral.ai/models/"
+  },
+  {
+    "source": "mistral",
+    "api_name": "ministral-8b-latest",
+    "slug": "ministral-8b-latest",
+    "name": "Ministral 8B",
+    "provider": "Mistral",
+    "parameters": "8B",
+    "tags": [
+      "open"
+    ],
+    "free": true,
+    "url": "https://mistral.ai/models/"
+  },
+  {
+    "source": "mistral",
+    "api_name": "mistral-embed",
+    "slug": "mistral-embed",
+    "name": "Mistral Embed",
+    "provider": "Mistral",
+    "tags": [
+      "open"
+    ],
+    "free": true,
+    "url": "https://mistral.ai/models/"
+  },
+  {
+    "source": "mistral",
+    "api_name": "open-mistral-nemo",
+    "slug": "open-mistral-nemo",
+    "name": "Mistral Nemo",
+    "provider": "Mistral",
+    "tags": [
+      "open"
+    ],
+    "free": true,
+    "url": "https://mistral.ai/models/"
+  },
+  {
+    "source": "mistral",
+    "api_name": "open-mixtral-8x7b",
+    "slug": "open-mixtral-8x7b",
+    "name": "Mixtral 8x7B",
+    "provider": "Mistral",
+    "parameters": "7B",
+    "tags": [
+      "open"
+    ],
+    "free": true,
+    "url": "https://mistral.ai/models/"
+  },
+  {
+    "source": "mistral",
+    "api_name": "open-mistral-7b",
+    "slug": "open-mistral-7b",
+    "name": "Mistral 7B",
+    "provider": "Mistral",
+    "parameters": "7B",
+    "tags": [
+      "open"
+    ],
+    "free": true,
+    "url": "https://mistral.ai/models/"
+  },
+  {
+    "source": "modal",
+    "api_name": "kimi-k3",
+    "slug": "kimi-k3",
+    "name": "LLM  Kimi K3 Moonshot AI's open flagship for long-horizon coding, knowledge work, and reasoning 2.8T MoE •1M context",
+    "provider": "Moonshot AI",
+    "tags": [
+      "LLM"
+    ],
+    "free": true,
+    "url": "https://modal.com/library/moonshot/kimi-k3"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "01-ai/yi-large",
+    "slug": "yi-large",
+    "name": "01-ai/yi-large",
+    "provider": "01-ai",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/01-ai-yi-large"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "adept/fuyu-8b",
+    "slug": "fuyu-8b",
+    "name": "adept/fuyu-8b",
+    "provider": "adept",
+    "parameters": "8B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/adept-fuyu-8b"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "ai21labs/jamba-1.5-large-instruct",
+    "slug": "jamba-1.5-large-instruct",
+    "name": "ai21labs/jamba-1.5-large-instruct",
+    "provider": "ai21labs",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/ai21labs-jamba-1.5-large-instruct"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "aisingapore/sea-lion-7b-instruct",
+    "slug": "sea-lion-7b-instruct",
+    "name": "aisingapore/sea-lion-7b-instruct",
+    "provider": "aisingapore",
+    "parameters": "7B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/aisingapore-sea-lion-7b-instruct"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "baai/bge-m3",
+    "slug": "bge-m3",
+    "name": "baai/bge-m3",
+    "provider": "baai",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/baai-bge-m3"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "bigcode/starcoder2-15b",
+    "slug": "starcoder2-15b",
+    "name": "bigcode/starcoder2-15b",
+    "provider": "bigcode",
+    "parameters": "15B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/bigcode-starcoder2-15b"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "databricks/dbrx-instruct",
+    "slug": "dbrx-instruct",
+    "name": "databricks/dbrx-instruct",
+    "provider": "databricks",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/databricks-dbrx-instruct"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "deepseek-ai/deepseek-coder-6.7b-instruct",
+    "slug": "deepseek-coder-6.7b-instruct",
+    "name": "deepseek-ai/deepseek-coder-6.7b-instruct",
+    "provider": "deepseek-ai",
+    "parameters": "7B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/deepseek-ai-deepseek-coder-6.7b-instruct"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "deepseek-ai/deepseek-v4-flash",
+    "slug": "deepseek-v4-flash",
+    "name": "deepseek-ai/deepseek-v4-flash",
+    "provider": "deepseek-ai",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/deepseek-ai-deepseek-v4-flash"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "deepseek-ai/deepseek-v4-pro",
+    "slug": "deepseek-v4-pro",
+    "name": "deepseek-ai/deepseek-v4-pro",
+    "provider": "deepseek-ai",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/deepseek-ai-deepseek-v4-pro"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "google/codegemma-1.1-7b",
+    "slug": "codegemma-1.1-7b",
+    "name": "google/codegemma-1.1-7b",
+    "provider": "google",
+    "parameters": "7B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/google-codegemma-1.1-7b"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "google/codegemma-7b",
+    "slug": "codegemma-7b",
+    "name": "google/codegemma-7b",
+    "provider": "google",
+    "parameters": "7B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/google-codegemma-7b"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "google/deplot",
+    "slug": "deplot",
+    "name": "google/deplot",
+    "provider": "google",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/google-deplot"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "google/diffusiongemma-26b-a4b-it",
+    "slug": "diffusiongemma-26b-a4b-it",
+    "name": "google/diffusiongemma-26b-a4b-it",
+    "provider": "google",
+    "parameters": "26B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/google-diffusiongemma-26b-a4b-it"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "google/gemma-2b",
+    "slug": "gemma-2b",
+    "name": "google/gemma-2b",
+    "provider": "google",
+    "parameters": "2B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/google-gemma-2b"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "google/gemma-3-12b-it",
+    "slug": "gemma-3-12b-it",
+    "name": "google/gemma-3-12b-it",
+    "provider": "google",
+    "parameters": "12B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/google-gemma-3-12b-it"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "google/gemma-3-4b-it",
+    "slug": "gemma-3-4b-it",
+    "name": "google/gemma-3-4b-it",
+    "provider": "google",
+    "parameters": "4B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/google-gemma-3-4b-it"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "google/gemma-4-31b-it",
+    "slug": "gemma-4-31b-it",
+    "name": "google/gemma-4-31b-it",
+    "provider": "google",
+    "parameters": "31B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/google-gemma-4-31b-it"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "google/recurrentgemma-2b",
+    "slug": "recurrentgemma-2b",
+    "name": "google/recurrentgemma-2b",
+    "provider": "google",
+    "parameters": "2B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/google-recurrentgemma-2b"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "ibm/granite-3.0-3b-a800m-instruct",
+    "slug": "granite-3.0-3b-a800m-instruct",
+    "name": "ibm/granite-3.0-3b-a800m-instruct",
+    "provider": "ibm",
+    "parameters": "800M",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/ibm-granite-3.0-3b-a800m-instruct"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "ibm/granite-3.0-8b-instruct",
+    "slug": "granite-3.0-8b-instruct",
+    "name": "ibm/granite-3.0-8b-instruct",
+    "provider": "ibm",
+    "parameters": "8B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/ibm-granite-3.0-8b-instruct"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "ibm/granite-34b-code-instruct",
+    "slug": "granite-34b-code-instruct",
+    "name": "ibm/granite-34b-code-instruct",
+    "provider": "ibm",
+    "parameters": "34B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/ibm-granite-34b-code-instruct"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "ibm/granite-8b-code-instruct",
+    "slug": "granite-8b-code-instruct",
+    "name": "ibm/granite-8b-code-instruct",
+    "provider": "ibm",
+    "parameters": "8B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/ibm-granite-8b-code-instruct"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "meta/codellama-70b",
+    "slug": "codellama-70b",
+    "name": "meta/codellama-70b",
+    "provider": "meta",
+    "parameters": "70B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/meta-codellama-70b"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "meta/llama-3.1-70b-instruct",
+    "slug": "llama-3.1-70b-instruct",
+    "name": "meta/llama-3.1-70b-instruct",
+    "provider": "meta",
+    "parameters": "70B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/meta-llama-3.1-70b-instruct"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "meta/llama-3.1-8b-instruct",
+    "slug": "llama-3.1-8b-instruct",
+    "name": "meta/llama-3.1-8b-instruct",
+    "provider": "meta",
+    "parameters": "8B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/meta-llama-3.1-8b-instruct"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "meta/llama-3.2-11b-vision-instruct",
+    "slug": "llama-3.2-11b-vision-instruct",
+    "name": "meta/llama-3.2-11b-vision-instruct",
+    "provider": "meta",
+    "parameters": "11B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/meta-llama-3.2-11b-vision-instruct"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "meta/llama-3.2-1b-instruct",
+    "slug": "llama-3.2-1b-instruct",
+    "name": "meta/llama-3.2-1b-instruct",
+    "provider": "meta",
+    "parameters": "1B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/meta-llama-3.2-1b-instruct"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "meta/llama-3.2-3b-instruct",
+    "slug": "llama-3.2-3b-instruct",
+    "name": "meta/llama-3.2-3b-instruct",
+    "provider": "meta",
+    "parameters": "3B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/meta-llama-3.2-3b-instruct"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "meta/llama-3.2-90b-vision-instruct",
+    "slug": "llama-3.2-90b-vision-instruct",
+    "name": "meta/llama-3.2-90b-vision-instruct",
+    "provider": "meta",
+    "parameters": "90B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/meta-llama-3.2-90b-vision-instruct"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "meta/llama-3.3-70b-instruct",
+    "slug": "llama-3.3-70b-instruct",
+    "name": "meta/llama-3.3-70b-instruct",
+    "provider": "meta",
+    "parameters": "70B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/meta-llama-3.3-70b-instruct"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "meta/llama-guard-4-12b",
+    "slug": "llama-guard-4-12b",
+    "name": "meta/llama-guard-4-12b",
+    "provider": "meta",
+    "parameters": "12B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/meta-llama-guard-4-12b"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "meta/llama2-70b",
+    "slug": "llama2-70b",
+    "name": "meta/llama2-70b",
+    "provider": "meta",
+    "parameters": "70B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/meta-llama2-70b"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "microsoft/kosmos-2",
+    "slug": "kosmos-2",
+    "name": "microsoft/kosmos-2",
+    "provider": "microsoft",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/microsoft-kosmos-2"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "microsoft/phi-3-vision-128k-instruct",
+    "slug": "phi-3-vision-128k-instruct",
+    "name": "microsoft/phi-3-vision-128k-instruct",
+    "provider": "microsoft",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/microsoft-phi-3-vision-128k-instruct"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "microsoft/phi-3.5-moe-instruct",
+    "slug": "phi-3.5-moe-instruct",
+    "name": "microsoft/phi-3.5-moe-instruct",
+    "provider": "microsoft",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/microsoft-phi-3.5-moe-instruct"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "minimaxai/minimax-m3",
+    "slug": "minimax-m3",
+    "name": "minimaxai/minimax-m3",
+    "provider": "minimaxai",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/minimaxai-minimax-m3"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "mistralai/codestral-22b-instruct-v0.1",
+    "slug": "codestral-22b-instruct-v0.1",
+    "name": "mistralai/codestral-22b-instruct-v0.1",
+    "provider": "mistralai",
+    "parameters": "22B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/mistralai-codestral-22b-instruct-v0.1"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "mistralai/mistral-7b-instruct-v0.3",
+    "slug": "mistral-7b-instruct-v0.3",
+    "name": "mistralai/mistral-7b-instruct-v0.3",
+    "provider": "mistralai",
+    "parameters": "7B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/mistralai-mistral-7b-instruct-v0.3"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "mistralai/mistral-large",
+    "slug": "mistral-large",
+    "name": "mistralai/mistral-large",
+    "provider": "mistralai",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/mistralai-mistral-large"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "mistralai/mistral-large-2-instruct",
+    "slug": "mistral-large-2-instruct",
+    "name": "mistralai/mistral-large-2-instruct",
+    "provider": "mistralai",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/mistralai-mistral-large-2-instruct"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "mistralai/mistral-medium-3.5-128b",
+    "slug": "mistral-medium-3.5-128b",
+    "name": "mistralai/mistral-medium-3.5-128b",
+    "provider": "mistralai",
+    "parameters": "28B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/mistralai-mistral-medium-3.5-128b"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "mistralai/mistral-nemotron",
+    "slug": "mistral-nemotron",
+    "name": "mistralai/mistral-nemotron",
+    "provider": "mistralai",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/mistralai-mistral-nemotron"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "mistralai/mixtral-8x22b-v0.1",
+    "slug": "mixtral-8x22b-v0.1",
+    "name": "mistralai/mixtral-8x22b-v0.1",
+    "provider": "mistralai",
+    "parameters": "22B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/mistralai-mixtral-8x22b-v0.1"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "moonshotai/kimi-k2.6",
+    "slug": "kimi-k2.6",
+    "name": "moonshotai/kimi-k2.6",
+    "provider": "moonshotai",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/moonshotai-kimi-k2.6"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nv-mistralai/mistral-nemo-12b-instruct",
+    "slug": "mistral-nemo-12b-instruct",
+    "name": "nv-mistralai/mistral-nemo-12b-instruct",
+    "provider": "nv-mistralai",
+    "parameters": "12B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nv-mistralai-mistral-nemo-12b-instruct"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/ai-synthetic-video-detector",
+    "slug": "ai-synthetic-video-detector",
+    "name": "nvidia/ai-synthetic-video-detector",
+    "provider": "nvidia",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-ai-synthetic-video-detector"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/cosmos-reason2-8b",
+    "slug": "cosmos-reason2-8b",
+    "name": "nvidia/cosmos-reason2-8b",
+    "provider": "nvidia",
+    "parameters": "8B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-cosmos-reason2-8b"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/embed-qa-4",
+    "slug": "embed-qa-4",
+    "name": "nvidia/embed-qa-4",
+    "provider": "nvidia",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-embed-qa-4"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/ising-calibration-1.5-31b",
+    "slug": "ising-calibration-1.5-31b",
+    "name": "nvidia/ising-calibration-1.5-31b",
+    "provider": "nvidia",
+    "parameters": "31B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-ising-calibration-1.5-31b"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/llama-3.1-nemoguard-8b-content-safety",
+    "slug": "llama-3.1-nemoguard-8b-content-safety",
+    "name": "nvidia/llama-3.1-nemoguard-8b-content-safety",
+    "provider": "nvidia",
+    "parameters": "8B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-llama-3.1-nemoguard-8b-content-safety"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/llama-3.1-nemoguard-8b-topic-control",
+    "slug": "llama-3.1-nemoguard-8b-topic-control",
+    "name": "nvidia/llama-3.1-nemoguard-8b-topic-control",
+    "provider": "nvidia",
+    "parameters": "8B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-llama-3.1-nemoguard-8b-topic-control"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/llama-3.1-nemotron-51b-instruct",
+    "slug": "llama-3.1-nemotron-51b-instruct",
+    "name": "nvidia/llama-3.1-nemotron-51b-instruct",
+    "provider": "nvidia",
+    "parameters": "1B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-llama-3.1-nemotron-51b-instruct"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/llama-3.1-nemotron-70b-instruct",
+    "slug": "llama-3.1-nemotron-70b-instruct",
+    "name": "nvidia/llama-3.1-nemotron-70b-instruct",
+    "provider": "nvidia",
+    "parameters": "70B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-llama-3.1-nemotron-70b-instruct"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/llama-3.1-nemotron-nano-8b-v1",
+    "slug": "llama-3.1-nemotron-nano-8b-v1",
+    "name": "nvidia/llama-3.1-nemotron-nano-8b-v1",
+    "provider": "nvidia",
+    "parameters": "8B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-llama-3.1-nemotron-nano-8b-v1"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/llama-3.1-nemotron-nano-vl-8b-v1",
+    "slug": "llama-3.1-nemotron-nano-vl-8b-v1",
+    "name": "nvidia/llama-3.1-nemotron-nano-vl-8b-v1",
+    "provider": "nvidia",
+    "parameters": "8B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-llama-3.1-nemotron-nano-vl-8b-v1"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
+    "slug": "llama-3.1-nemotron-safety-guard-8b-v3",
+    "name": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
+    "provider": "nvidia",
+    "parameters": "8B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-llama-3.1-nemotron-safety-guard-8b-v3"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/llama-3.1-nemotron-ultra-253b-v1",
+    "slug": "llama-3.1-nemotron-ultra-253b-v1",
+    "name": "nvidia/llama-3.1-nemotron-ultra-253b-v1",
+    "provider": "nvidia",
+    "parameters": "253B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-llama-3.1-nemotron-ultra-253b-v1"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/llama-3.2-nemoretriever-1b-vlm-embed-v1",
+    "slug": "llama-3.2-nemoretriever-1b-vlm-embed-v1",
+    "name": "nvidia/llama-3.2-nemoretriever-1b-vlm-embed-v1",
+    "provider": "nvidia",
+    "parameters": "1B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-llama-3.2-nemoretriever-1b-vlm-embed-v1"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/llama-3.2-nv-embedqa-1b-v1",
+    "slug": "llama-3.2-nv-embedqa-1b-v1",
+    "name": "nvidia/llama-3.2-nv-embedqa-1b-v1",
+    "provider": "nvidia",
+    "parameters": "1B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-llama-3.2-nv-embedqa-1b-v1"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/llama-3.3-nemotron-super-49b-v1",
+    "slug": "llama-3.3-nemotron-super-49b-v1",
+    "name": "nvidia/llama-3.3-nemotron-super-49b-v1",
+    "provider": "nvidia",
+    "parameters": "9B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-llama-3.3-nemotron-super-49b-v1"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/llama-3.3-nemotron-super-49b-v1.5",
+    "slug": "llama-3.3-nemotron-super-49b-v1.5",
+    "name": "nvidia/llama-3.3-nemotron-super-49b-v1.5",
+    "provider": "nvidia",
+    "parameters": "9B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-llama-3.3-nemotron-super-49b-v1.5"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/llama-nemotron-embed-1b-v2",
+    "slug": "llama-nemotron-embed-1b-v2",
+    "name": "nvidia/llama-nemotron-embed-1b-v2",
+    "provider": "nvidia",
+    "parameters": "1B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-llama-nemotron-embed-1b-v2"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/llama-nemotron-embed-vl-1b-v2",
+    "slug": "llama-nemotron-embed-vl-1b-v2",
+    "name": "nvidia/llama-nemotron-embed-vl-1b-v2",
+    "provider": "nvidia",
+    "parameters": "1B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-llama-nemotron-embed-vl-1b-v2"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/llama3-chatqa-1.5-70b",
+    "slug": "llama3-chatqa-1.5-70b",
+    "name": "nvidia/llama3-chatqa-1.5-70b",
+    "provider": "nvidia",
+    "parameters": "70B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-llama3-chatqa-1.5-70b"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/mistral-nemo-minitron-8b-8k-instruct",
+    "slug": "mistral-nemo-minitron-8b-8k-instruct",
+    "name": "nvidia/mistral-nemo-minitron-8b-8k-instruct",
+    "provider": "nvidia",
+    "parameters": "8B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-mistral-nemo-minitron-8b-8k-instruct"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/nemoretriever-parse",
+    "slug": "nemoretriever-parse",
+    "name": "nvidia/nemoretriever-parse",
+    "provider": "nvidia",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-nemoretriever-parse"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/nemotron-3-embed-1b",
+    "slug": "nemotron-3-embed-1b",
+    "name": "nvidia/nemotron-3-embed-1b",
+    "provider": "nvidia",
+    "parameters": "1B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-nemotron-3-embed-1b"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/nemotron-3-nano-30b-a3b",
+    "slug": "nemotron-3-nano-30b-a3b",
+    "name": "nvidia/nemotron-3-nano-30b-a3b",
+    "provider": "nvidia",
+    "parameters": "30B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-nemotron-3-nano-30b-a3b"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+    "slug": "nemotron-3-nano-omni-30b-a3b-reasoning",
+    "name": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+    "provider": "nvidia",
+    "parameters": "30B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/nemotron-3-super-120b-a12b",
+    "slug": "nemotron-3-super-120b-a12b",
+    "name": "nvidia/nemotron-3-super-120b-a12b",
+    "provider": "nvidia",
+    "parameters": "120B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-nemotron-3-super-120b-a12b"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/nemotron-3-ultra-550b-a55b",
+    "slug": "nemotron-3-ultra-550b-a55b",
+    "name": "nvidia/nemotron-3-ultra-550b-a55b",
+    "provider": "nvidia",
+    "parameters": "55B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-nemotron-3-ultra-550b-a55b"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/nemotron-3.5-content-safety",
+    "slug": "nemotron-3.5-content-safety",
+    "name": "nvidia/nemotron-3.5-content-safety",
+    "provider": "nvidia",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-nemotron-3.5-content-safety"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/nemotron-4-340b-instruct",
+    "slug": "nemotron-4-340b-instruct",
+    "name": "nvidia/nemotron-4-340b-instruct",
+    "provider": "nvidia",
+    "parameters": "40B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-nemotron-4-340b-instruct"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/nemotron-4-340b-reward",
+    "slug": "nemotron-4-340b-reward",
+    "name": "nvidia/nemotron-4-340b-reward",
+    "provider": "nvidia",
+    "parameters": "40B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-nemotron-4-340b-reward"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/nemotron-mini-4b-instruct",
+    "slug": "nemotron-mini-4b-instruct",
+    "name": "nvidia/nemotron-mini-4b-instruct",
+    "provider": "nvidia",
+    "parameters": "4B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-nemotron-mini-4b-instruct"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/nemotron-nano-12b-v2-vl",
+    "slug": "nemotron-nano-12b-v2-vl",
+    "name": "nvidia/nemotron-nano-12b-v2-vl",
+    "provider": "nvidia",
+    "parameters": "12B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-nemotron-nano-12b-v2-vl"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/nemotron-nano-3-30b-a3b",
+    "slug": "nemotron-nano-3-30b-a3b",
+    "name": "nvidia/nemotron-nano-3-30b-a3b",
+    "provider": "nvidia",
+    "parameters": "30B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-nemotron-nano-3-30b-a3b"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/nemotron-parse",
+    "slug": "nemotron-parse",
+    "name": "nvidia/nemotron-parse",
+    "provider": "nvidia",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-nemotron-parse"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/neva-22b",
+    "slug": "neva-22b",
+    "name": "nvidia/neva-22b",
+    "provider": "nvidia",
+    "parameters": "22B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-neva-22b"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/nv-embed-v1",
+    "slug": "nv-embed-v1",
+    "name": "nvidia/nv-embed-v1",
+    "provider": "nvidia",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-nv-embed-v1"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/nv-embedcode-7b-v1",
+    "slug": "nv-embedcode-7b-v1",
+    "name": "nvidia/nv-embedcode-7b-v1",
+    "provider": "nvidia",
+    "parameters": "7B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-nv-embedcode-7b-v1"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/nv-embedqa-e5-v5",
+    "slug": "nv-embedqa-e5-v5",
+    "name": "nvidia/nv-embedqa-e5-v5",
+    "provider": "nvidia",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-nv-embedqa-e5-v5"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/nv-embedqa-mistral-7b-v2",
+    "slug": "nv-embedqa-mistral-7b-v2",
+    "name": "nvidia/nv-embedqa-mistral-7b-v2",
+    "provider": "nvidia",
+    "parameters": "7B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-nv-embedqa-mistral-7b-v2"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/nvclip",
+    "slug": "nvclip",
+    "name": "nvidia/nvclip",
+    "provider": "nvidia",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-nvclip"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/nvidia-nemotron-nano-9b-v2",
+    "slug": "nvidia-nemotron-nano-9b-v2",
+    "name": "nvidia/nvidia-nemotron-nano-9b-v2",
+    "provider": "nvidia",
+    "parameters": "9B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-nvidia-nemotron-nano-9b-v2"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/riva-translate-4b-instruct",
+    "slug": "riva-translate-4b-instruct",
+    "name": "nvidia/riva-translate-4b-instruct",
+    "provider": "nvidia",
+    "parameters": "4B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-riva-translate-4b-instruct"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/riva-translate-4b-instruct-v1.1",
+    "slug": "riva-translate-4b-instruct-v1.1",
+    "name": "nvidia/riva-translate-4b-instruct-v1.1",
+    "provider": "nvidia",
+    "parameters": "4B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-riva-translate-4b-instruct-v1.1"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/riva-translate-4b-instruct-v2",
+    "slug": "riva-translate-4b-instruct-v2",
+    "name": "nvidia/riva-translate-4b-instruct-v2",
+    "provider": "nvidia",
+    "parameters": "4B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-riva-translate-4b-instruct-v2"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "nvidia/vila",
+    "slug": "vila",
+    "name": "nvidia/vila",
+    "provider": "nvidia",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/nvidia-vila"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "openai/gpt-oss-120b",
+    "slug": "gpt-oss-120b",
+    "name": "openai/gpt-oss-120b",
+    "provider": "openai",
+    "parameters": "120B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/openai-gpt-oss-120b"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "openai/gpt-oss-20b",
+    "slug": "gpt-oss-20b",
+    "name": "openai/gpt-oss-20b",
+    "provider": "openai",
+    "parameters": "20B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/openai-gpt-oss-20b"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "poolside/laguna-xs-2.1",
+    "slug": "laguna-xs-2.1",
+    "name": "poolside/laguna-xs-2.1",
+    "provider": "poolside",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/poolside-laguna-xs-2.1"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "snowflake/arctic-embed-l",
+    "slug": "arctic-embed-l",
+    "name": "snowflake/arctic-embed-l",
+    "provider": "snowflake",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/snowflake-arctic-embed-l"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "stepfun-ai/step-3.7-flash",
+    "slug": "step-3.7-flash",
+    "name": "stepfun-ai/step-3.7-flash",
+    "provider": "stepfun-ai",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/stepfun-ai-step-3.7-flash"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "thinkingmachines/inkling",
+    "slug": "inkling",
+    "name": "thinkingmachines/inkling",
+    "provider": "thinkingmachines",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/thinkingmachines-inkling"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "writer/palmyra-creative-122b",
+    "slug": "palmyra-creative-122b",
+    "name": "writer/palmyra-creative-122b",
+    "provider": "writer",
+    "parameters": "22B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/writer-palmyra-creative-122b"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "writer/palmyra-fin-70b-32k",
+    "slug": "palmyra-fin-70b-32k",
+    "name": "writer/palmyra-fin-70b-32k",
+    "provider": "writer",
+    "parameters": "70B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/writer-palmyra-fin-70b-32k"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "writer/palmyra-med-70b",
+    "slug": "palmyra-med-70b",
+    "name": "writer/palmyra-med-70b",
+    "provider": "writer",
+    "parameters": "70B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/writer-palmyra-med-70b"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "writer/palmyra-med-70b-32k",
+    "slug": "palmyra-med-70b-32k",
+    "name": "writer/palmyra-med-70b-32k",
+    "provider": "writer",
+    "parameters": "70B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/writer-palmyra-med-70b-32k"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "z-ai/glm-5.2",
+    "slug": "glm-5.2",
+    "name": "z-ai/glm-5.2",
+    "provider": "z-ai",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/z-ai-glm-5.2"
+  },
+  {
+    "source": "nvidia",
+    "api_name": "zyphra/zamba2-7b-instruct",
+    "slug": "zamba2-7b-instruct",
+    "name": "zyphra/zamba2-7b-instruct",
+    "provider": "zyphra",
+    "parameters": "7B",
+    "tags": [
+      "coding"
+    ],
+    "free": true,
+    "url": "https://build.nvidia.com/models/zyphra-zamba2-7b-instruct"
+  },
+  {
+    "source": "ollama",
+    "api_name": "glm-5.2",
+    "slug": "glm-5.2",
+    "name": "glm-5.2\n      \n      GLM-5.2 is Z.ai’s flagship model for the era of long-horizon tasks. \n    \n    \n      \n        \n        \n        \n          tools\n        \n        \n          thinking\n        \n        \n        \n        \n          cloud\n        \n        \n      \n      \n        \n          \n            \n              \n            \n            286K\n             Pulls\n          \n        \n        \n          \n            \n              \n              \n            \n            1\n             Tag\n          \n        \n        \n          \n            \n              \n            \n            Updated \n            1 month ago",
+    "provider": "Unknown",
+    "free": true,
+    "url": "https://ollama.com/library/glm-5.2"
+  },
+  {
+    "source": "ollama",
+    "api_name": "gemma4",
+    "slug": "gemma4",
+    "name": "gemma4\n      \n      Gemma 4 models are designed to deliver frontier-level performance at each size. They are well-suited for reasoning, agentic workflows, coding, and multimodal understanding.\n    \n    \n      \n        \n        vision\n        \n        \n        \n          tools\n        \n        \n          thinking\n        \n        \n        \n          audio\n        \n        \n          cloud\n        \n        \n          e2b\n        \n          e4b\n        \n          12b\n        \n          26b\n        \n          31b\n        \n      \n      \n        \n          \n            \n              \n            \n            20.3M\n             Pulls\n          \n        \n        \n          \n            \n              \n              \n            \n            49\n             Tags\n          \n        \n        \n          \n            \n              \n            \n            Updated \n            1 month ago",
+    "provider": "Google",
+    "tags": [
+      "vision"
+    ],
+    "free": true,
+    "url": "https://ollama.com/library/gemma4"
+  },
+  {
+    "source": "ollama",
+    "api_name": "qwen3.5",
+    "slug": "qwen3.5",
+    "name": "qwen3.5\n      \n      Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.\n    \n    \n      \n        \n        vision\n        \n        \n        \n          tools\n        \n        \n          thinking\n        \n        \n        \n        \n          cloud\n        \n        \n          0.8b\n        \n          2b\n        \n          4b\n        \n          9b\n        \n          27b\n        \n          35b\n        \n          122b\n        \n      \n      \n        \n          \n            \n              \n            \n            16.7M\n             Pulls\n          \n        \n        \n          \n            \n              \n              \n            \n            64\n             Tags\n          \n        \n        \n          \n            \n              \n            \n            Updated \n            2 months ago",
+    "provider": "Alibaba Cloud",
+    "tags": [
+      "vision"
+    ],
+    "free": true,
+    "url": "https://ollama.com/library/qwen3.5"
+  },
+  {
+    "source": "ollama",
+    "api_name": "glm-5.1",
+    "slug": "glm-5.1",
+    "name": "glm-5.1\n      \n      GLM-5.1 is our next-generation flagship model for agentic engineering, with significantly stronger coding capabilities than its predecessor. It achieves state-of-the-art performance on SWE-Bench Pro and leads GLM-5 by a wide margin.\n    \n    \n      \n        \n        \n        \n          tools\n        \n        \n          thinking\n        \n        \n        \n        \n          cloud\n        \n        \n      \n      \n        \n          \n            \n              \n            \n            2.3M\n             Pulls\n          \n        \n        \n          \n            \n              \n              \n            \n            1\n             Tag\n          \n        \n        \n          \n            \n              \n            \n            Updated \n            3 months ago",
+    "provider": "Unknown",
+    "free": true,
+    "url": "https://ollama.com/library/glm-5.1"
+  },
+  {
+    "source": "ollama",
+    "api_name": "nemotron-3-super",
+    "slug": "nemotron-3-super",
+    "name": "nemotron-3-super\n      \n      NVIDIA Nemotron 3 Super is a 120B open MoE model activating just 12B parameters to deliver maximum compute efficiency and accuracy for complex multi-agent applications.\n    \n    \n      \n        \n        \n        \n          tools\n        \n        \n          thinking\n        \n        \n        \n        \n          cloud\n        \n        \n          120b\n        \n      \n      \n        \n          \n            \n              \n            \n            2.9M\n             Pulls\n          \n        \n        \n          \n            \n              \n              \n            \n            7\n             Tags\n          \n        \n        \n          \n            \n              \n            \n            Updated \n            4 months ago",
+    "provider": "Unknown",
+    "free": true,
+    "url": "https://ollama.com/library/nemotron-3-super"
+  },
+  {
+    "source": "ollama",
+    "api_name": "minimax-m3",
+    "slug": "minimax-m3",
+    "name": "minimax-m3\n      \n      MiniMax M3: Coding & Agentic Frontier. 1M context window. Native Multimodality.\n    \n    \n      \n        \n        vision\n        \n        \n        \n          tools\n        \n        \n          thinking\n        \n        \n        \n        \n          cloud\n        \n        \n      \n      \n        \n          \n            \n              \n            \n            348.3K\n             Pulls\n          \n        \n        \n          \n            \n              \n              \n            \n            1\n             Tag\n          \n        \n        \n          \n            \n              \n            \n            Updated \n            2 months ago",
+    "provider": "Unknown",
+    "tags": [
+      "vision"
+    ],
+    "free": true,
+    "url": "https://ollama.com/library/minimax-m3"
+  },
+  {
+    "source": "ollama",
+    "api_name": "kimi-k2.7-code",
+    "slug": "kimi-k2.7-code",
+    "name": "kimi-k2.7-code\n      \n      Kimi K2.7 Code is Moonshot AI's coding-focused agentic model built upon Kimi K2.6, with substantial improvements on real-world long-horizon coding tasks and roughly 30% lower thinking-token usage.\n    \n    \n      \n        \n        vision\n        \n        \n        \n          tools\n        \n        \n          thinking\n        \n        \n        \n        \n          cloud\n        \n        \n      \n      \n        \n          \n            \n              \n            \n            202.2K\n             Pulls\n          \n        \n        \n          \n            \n              \n              \n            \n            1\n             Tag\n          \n        \n        \n          \n            \n              \n            \n            Updated \n            1 month ago",
+    "provider": "Unknown",
+    "tags": [
+      "code",
+      "vision"
+    ],
+    "free": true,
+    "url": "https://ollama.com/library/kimi-k2.7-code"
+  },
+  {
+    "source": "ollama",
+    "api_name": "kimi-k2.6",
+    "slug": "kimi-k2.6",
+    "name": "kimi-k2.6\n      \n      Kimi K2.6 is an open-source, native multimodal agentic model that advances practical capabilities in long-horizon coding, coding-driven design, proactive autonomous execution, and swarm-based task orchestration.\n    \n    \n      \n        \n        vision\n        \n        \n        \n          tools\n        \n        \n          thinking\n        \n        \n        \n        \n          cloud\n        \n        \n      \n      \n        \n          \n            \n              \n            \n            410.9K\n             Pulls\n          \n        \n        \n          \n            \n              \n              \n            \n            1\n             Tag\n          \n        \n        \n          \n            \n              \n            \n            Updated \n            3 months ago",
+    "provider": "Unknown",
+    "tags": [
+      "vision"
+    ],
+    "free": true,
+    "url": "https://ollama.com/library/kimi-k2.6"
+  },
+  {
+    "source": "ollama",
+    "api_name": "deepseek-v4-pro",
+    "slug": "deepseek-v4-pro",
+    "name": "deepseek-v4-pro\n      \n      DeepSeek-V4-Pro is a frontier Mixture-of-Experts model with a large context window and three reasoning modes.\n    \n    \n      \n        \n        \n        \n          tools\n        \n        \n          thinking\n        \n        \n        \n        \n          cloud\n        \n        \n      \n      \n        \n          \n            \n              \n            \n            301.9K\n             Pulls\n          \n        \n        \n          \n            \n              \n              \n            \n            1\n             Tag\n          \n        \n        \n          \n            \n              \n            \n            Updated \n            3 months ago",
+    "provider": "DeepSeek",
+    "free": true,
+    "url": "https://ollama.com/library/deepseek-v4-pro"
+  },
+  {
+    "source": "ollama",
+    "api_name": "deepseek-v4-flash",
+    "slug": "deepseek-v4-flash",
+    "name": "deepseek-v4-flash\n      \n      DeepSeek-V4-Flash is a preview of the DeepSeek-V4 series, a Mixture-of-Experts model with 284B total parameters and 13B activated, built for efficient reasoning across a 1M-token context window.\n    \n    \n      \n        \n        \n        \n          tools\n        \n        \n          thinking\n        \n        \n        \n        \n          cloud\n        \n        \n      \n      \n        \n          \n            \n              \n            \n            296.7K\n             Pulls\n          \n        \n        \n          \n            \n              \n              \n            \n            2\n             Tags\n          \n        \n        \n          \n            \n              \n            \n            Updated \n            12 hours ago",
+    "provider": "DeepSeek",
+    "free": true,
+    "url": "https://ollama.com/library/deepseek-v4-flash"
+  },
+  {
+    "source": "ollama",
+    "api_name": "nemotron-3-ultra",
+    "slug": "nemotron-3-ultra",
+    "name": "nemotron-3-ultra\n      \n      NVIDIA Nemotron 3 Ultra is built for high-throughput reasoning and long-running agent workflows.\n    \n    \n      \n        \n        \n        \n          tools\n        \n        \n          thinking\n        \n        \n        \n        \n          cloud\n        \n        \n      \n      \n        \n          \n            \n              \n            \n            35.1K\n             Pulls\n          \n        \n        \n          \n            \n              \n              \n            \n            1\n             Tag\n          \n        \n        \n          \n            \n              \n            \n            Updated \n            1 month ago",
+    "provider": "Unknown",
+    "free": true,
+    "url": "https://ollama.com/library/nemotron-3-ultra"
+  },
+  {
+    "source": "ollama",
+    "api_name": "gpt-oss",
+    "slug": "gpt-oss",
+    "name": "gpt-oss\n      \n      OpenAI’s open-weight models designed for powerful reasoning, agentic tasks, and versatile developer use cases.\n    \n    \n      \n        \n        \n        \n          tools\n        \n        \n          thinking\n        \n        \n        \n        \n          cloud\n        \n        \n          20b\n        \n          120b\n        \n      \n      \n        \n          \n            \n              \n            \n            11.3M\n             Pulls\n          \n        \n        \n          \n            \n              \n              \n            \n            5\n             Tags\n          \n        \n        \n          \n            \n              \n            \n            Updated \n            9 months ago",
+    "provider": "Unknown",
+    "free": true,
+    "url": "https://ollama.com/library/gpt-oss"
+  },
+  {
+    "source": "ollama",
+    "api_name": "gemini-3-flash-preview",
+    "slug": "gemini-3-flash-preview",
+    "name": "gemini-3-flash-preview\n      \n      Gemini 3 Flash offers frontier intelligence built for speed at a fraction of the cost.\n    \n    \n      \n        \n        vision\n        \n        \n        \n          tools\n        \n        \n          thinking\n        \n        \n        \n        \n          cloud\n        \n        \n      \n      \n        \n          \n            \n              \n            \n            2.3M\n             Pulls\n          \n        \n        \n          \n            \n              \n              \n            \n            1\n             Tag\n          \n        \n        \n          \n            \n              \n            \n            Updated \n            7 months ago",
+    "provider": "Unknown",
+    "tags": [
+      "vision"
+    ],
+    "free": true,
+    "url": "https://ollama.com/library/gemini-3-flash-preview"
+  },
+  {
+    "source": "ollama",
+    "api_name": "nemotron-3-nano",
+    "slug": "nemotron-3-nano",
+    "name": "nemotron-3-nano\n      \n      Nemotron-3-Nano is a new Standard for Efficient, Open, and Intelligent Agentic Models, now updated with a 4B parameter count model.\n    \n    \n      \n        \n        \n        \n          tools\n        \n        \n          thinking\n        \n        \n        \n        \n          cloud\n        \n        \n          4b\n        \n          30b\n        \n      \n      \n        \n          \n            \n              \n            \n            658.3K\n             Pulls\n          \n        \n        \n          \n            \n              \n              \n            \n            9\n             Tags\n          \n        \n        \n          \n            \n              \n            \n            Updated \n            4 months ago",
+    "provider": "Unknown",
+    "free": true,
+    "url": "https://ollama.com/library/nemotron-3-nano"
+  },
+  {
+    "source": "ollama",
+    "api_name": "mistral-large-3",
+    "slug": "mistral-large-3",
+    "name": "mistral-large-3\n      \n      A general-purpose multimodal mixture-of-experts model for production-grade tasks and enterprise workloads.\n    \n    \n      \n        \n        vision\n        \n        \n        \n          tools\n        \n        \n        \n        \n        \n          cloud\n        \n        \n      \n      \n        \n          \n            \n              \n            \n            80.6K\n             Pulls\n          \n        \n        \n          \n            \n              \n              \n            \n            1\n             Tag\n          \n        \n        \n          \n            \n              \n            \n            Updated \n            8 months ago",
+    "provider": "Mistral",
+    "tags": [
+      "vision"
+    ],
+    "free": true,
+    "url": "https://ollama.com/library/mistral-large-3"
+  },
+  {
+    "source": "openrouter",
+    "api_name": "google/gemma-4-26b-a4b-it:free",
+    "slug": "google/gemma-4-26b-a4b-it",
+    "name": "Google: Gemma 4 26B A4B  (free)",
+    "provider": "google",
+    "parameters": "26B",
+    "context_length": 262144,
+    "tags": [
+      "free"
+    ],
+    "free": true,
+    "url": "https://openrouter.ai/models/google-gemma-4-26b-a4b-it"
+  },
+  {
+    "source": "openrouter",
+    "api_name": "google/gemma-4-31b-it:free",
+    "slug": "google/gemma-4-31b-it",
+    "name": "Google: Gemma 4 31B (free)",
+    "provider": "google",
+    "parameters": "31B",
+    "context_length": 262144,
+    "tags": [
+      "free"
+    ],
+    "free": true,
+    "url": "https://openrouter.ai/models/google-gemma-4-31b-it"
+  },
+  {
+    "source": "openrouter",
+    "api_name": "google/lyria-3-pro-preview",
+    "slug": "google/lyria-3-pro-preview",
+    "name": "Google: Lyria 3 Pro Preview",
+    "provider": "google",
+    "context_length": 1048576,
+    "tags": [
+      "free"
+    ],
+    "free": true,
+    "url": "https://openrouter.ai/models/google-lyria-3-pro-preview"
+  },
+  {
+    "source": "openrouter",
+    "api_name": "google/lyria-3-clip-preview",
+    "slug": "google/lyria-3-clip-preview",
+    "name": "Google: Lyria 3 Clip Preview",
+    "provider": "google",
+    "context_length": 1048576,
+    "tags": [
+      "free"
+    ],
+    "free": true,
+    "url": "https://openrouter.ai/models/google-lyria-3-clip-preview"
+  },
+  {
+    "source": "openrouter",
+    "api_name": "openrouter/free",
+    "slug": "openrouter/free",
+    "name": "Free Models Router",
+    "provider": "openrouter",
+    "context_length": 200000,
+    "tags": [
+      "free"
+    ],
+    "free": true,
+    "url": "https://openrouter.ai/models/openrouter-free"
+  },
+  {
+    "source": "openrouter",
+    "api_name": "nvidia/nemotron-3-nano-30b-a3b:free",
+    "slug": "nvidia/nemotron-3-nano-30b-a3b",
+    "name": "NVIDIA: Nemotron 3 Nano 30B A3B (free)",
+    "provider": "nvidia",
+    "parameters": "30B",
+    "context_length": 256000,
+    "tags": [
+      "free"
+    ],
+    "free": true,
+    "url": "https://openrouter.ai/models/nvidia-nemotron-3-nano-30b-a3b"
+  },
+  {
+    "source": "openrouter",
+    "api_name": "nvidia/nemotron-nano-12b-v2-vl:free",
+    "slug": "nvidia/nemotron-nano-12b-v2-vl",
+    "name": "NVIDIA: Nemotron Nano 12B 2 VL (free)",
+    "provider": "nvidia",
+    "parameters": "12B",
+    "context_length": 128000,
+    "tags": [
+      "free"
+    ],
+    "free": true,
+    "url": "https://openrouter.ai/models/nvidia-nemotron-nano-12b-v2-vl"
+  },
+  {
+    "source": "openrouter",
+    "api_name": "nvidia/nemotron-nano-9b-v2:free",
+    "slug": "nvidia/nemotron-nano-9b-v2",
+    "name": "NVIDIA: Nemotron Nano 9B V2 (free)",
+    "provider": "nvidia",
+    "parameters": "9B",
+    "context_length": 128000,
+    "tags": [
+      "free"
+    ],
+    "free": true,
+    "url": "https://openrouter.ai/models/nvidia-nemotron-nano-9b-v2"
+  },
+  {
+    "source": "openrouter",
+    "api_name": "openai/gpt-oss-20b:free",
+    "slug": "openai/gpt-oss-20b",
+    "name": "OpenAI: gpt-oss-20b (free)",
+    "provider": "openai",
+    "parameters": "20B",
+    "context_length": 131072,
+    "tags": [
+      "free"
+    ],
+    "free": true,
+    "url": "https://openrouter.ai/models/openai-gpt-oss-20b"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "openai",
+    "slug": "openai",
+    "name": "GPT-5.4 Nano",
+    "provider": "OpenAI",
+    "context_length": 400000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#openai"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "openai-fast",
+    "slug": "openai-fast",
+    "name": "GPT-5 Nano",
+    "provider": "OpenAI",
+    "context_length": 400000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#openai-fast"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "gpt-5.4",
+    "slug": "gpt-5-4",
+    "name": "GPT-5.4",
+    "provider": "OpenAI",
+    "context_length": 1050000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#gpt-5-4"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "gpt-5.4-mini",
+    "slug": "gpt-5-4-mini",
+    "name": "GPT-5.4 Mini",
+    "provider": "OpenAI",
+    "context_length": 400000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#gpt-5-4-mini"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "openai-large",
+    "slug": "openai-large",
+    "name": "GPT-5.5",
+    "provider": "OpenAI",
+    "context_length": 1050000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#openai-large"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "gpt-5.6-sol",
+    "slug": "gpt-5-6-sol",
+    "name": "ChatGPT 5.6 Sol",
+    "provider": "OpenAI",
+    "context_length": 1050000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#gpt-5-6-sol"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "gpt-5.6-terra",
+    "slug": "gpt-5-6-terra",
+    "name": "ChatGPT 5.6 Terra",
+    "provider": "OpenAI",
+    "context_length": 1050000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#gpt-5-6-terra"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "gpt-5.6-luna",
+    "slug": "gpt-5-6-luna",
+    "name": "ChatGPT 5.6 Luna",
+    "provider": "OpenAI",
+    "context_length": 1050000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#gpt-5-6-luna"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "mercury",
+    "slug": "mercury",
+    "name": "Mercury 2",
+    "provider": "Inception",
+    "context_length": 128000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#mercury"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "command-a-plus",
+    "slug": "command-a-plus",
+    "name": "Cohere Command A+",
+    "provider": "Cohere",
+    "context_length": 128000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#command-a-plus"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "qwen-coder",
+    "slug": "qwen-coder",
+    "name": "Qwen3 Coder 30B",
+    "provider": "Qwen",
+    "context_length": 262144,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#qwen-coder"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "mistral-small-3.2",
+    "slug": "mistral-small-3-2",
+    "name": "Mistral Small 3.2",
+    "provider": "Mistral",
+    "context_length": 128000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#mistral-small-3-2"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "mistral",
+    "slug": "mistral",
+    "name": "Mistral Small 4",
+    "provider": "Mistral",
+    "context_length": 262144,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#mistral"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "openai-audio",
+    "slug": "openai-audio",
+    "name": "GPT Audio Mini",
+    "provider": "OpenAI",
+    "context_length": 128000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#openai-audio"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "openai-audio-large",
+    "slug": "openai-audio-large",
+    "name": "GPT Audio 1.5",
+    "provider": "OpenAI",
+    "context_length": 128000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#openai-audio-large"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "gemini-3-flash",
+    "slug": "gemini-3-flash",
+    "name": "Gemini 3 Flash",
+    "provider": "Google",
+    "context_length": 1048576,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#gemini-3-flash"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "gemini",
+    "slug": "gemini",
+    "name": "Gemini 3.6 Flash",
+    "provider": "Google",
+    "context_length": 1048576,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#gemini"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "gemini-flash-lite-3.5",
+    "slug": "gemini-flash-lite-3-5",
+    "name": "Gemini 3.5 Flash Lite",
+    "provider": "Google",
+    "context_length": 1048576,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#gemini-flash-lite-3-5"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "gemini-fast",
+    "slug": "gemini-fast",
+    "name": "Gemini 2.5 Flash Lite",
+    "provider": "Google",
+    "context_length": 1048576,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#gemini-fast"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "deepseek",
+    "slug": "deepseek",
+    "name": "DeepSeek V4 Flash 0731",
+    "provider": "DeepSeek",
+    "context_length": 1048576,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#deepseek"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "gemma",
+    "slug": "gemma",
+    "name": "Gemma 4 26B A4B",
+    "provider": "Google",
+    "context_length": 262144,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#gemma"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "deepseek-pro",
+    "slug": "deepseek-pro",
+    "name": "DeepSeek V4 Pro",
+    "provider": "DeepSeek",
+    "context_length": 1048576,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#deepseek-pro"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "grok",
+    "slug": "grok",
+    "name": "Grok 4.20 Non-Reasoning",
+    "provider": "xAI",
+    "context_length": 262144,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#grok"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "grok-4-20-reasoning",
+    "slug": "grok-4-20-reasoning",
+    "name": "Grok 4.20 Reasoning",
+    "provider": "xAI",
+    "context_length": 262144,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#grok-4-20-reasoning"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "grok-large",
+    "slug": "grok-large",
+    "name": "Grok 4.3",
+    "provider": "xAI",
+    "context_length": 1048576,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#grok-large"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "grok-4.5",
+    "slug": "grok-4-5",
+    "name": "Grok 4.5",
+    "provider": "xAI",
+    "context_length": 500000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#grok-4-5"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "gemini-search",
+    "slug": "gemini-search",
+    "name": "Google Gemini 2.5 Flash Lite Search",
+    "provider": "Google",
+    "context_length": 1048576,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#gemini-search"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "gemini-search-fast",
+    "slug": "gemini-search-fast",
+    "name": "Gemini 3.5 Flash Lite Search",
+    "provider": "Google",
+    "context_length": 1048576,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#gemini-search-fast"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "gemini-search-large",
+    "slug": "gemini-search-large",
+    "name": "Gemini 3.6 Flash Search",
+    "provider": "Google",
+    "context_length": 1048576,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#gemini-search-large"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "midijourney",
+    "slug": "midijourney",
+    "name": "MIDIjourney",
+    "provider": "Pollinations",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#midijourney"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "midijourney-large",
+    "slug": "midijourney-large",
+    "name": "MIDIjourney Large",
+    "provider": "Pollinations",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#midijourney-large"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "claude-fast",
+    "slug": "claude-fast",
+    "name": "Claude Haiku 4.5",
+    "provider": "Anthropic",
+    "context_length": 200000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#claude-fast"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "claude",
+    "slug": "claude",
+    "name": "Claude Sonnet 4.6",
+    "provider": "Anthropic",
+    "context_length": 1000000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#claude"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "claude-sonnet-5",
+    "slug": "claude-sonnet-5",
+    "name": "Claude Sonnet 5",
+    "provider": "Anthropic",
+    "context_length": 1000000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#claude-sonnet-5"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "claude-opus-4.6",
+    "slug": "claude-opus-4-6",
+    "name": "Claude Opus 4.6",
+    "provider": "Anthropic",
+    "context_length": 1000000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#claude-opus-4-6"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "claude-opus-4.7",
+    "slug": "claude-opus-4-7",
+    "name": "Claude Opus 4.7",
+    "provider": "Anthropic",
+    "context_length": 1000000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#claude-opus-4-7"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "claude-large",
+    "slug": "claude-large",
+    "name": "Claude Opus 5",
+    "provider": "Anthropic",
+    "context_length": 1000000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#claude-large"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "claude-fable-5",
+    "slug": "claude-fable-5",
+    "name": "Claude Fable 5",
+    "provider": "Anthropic",
+    "context_length": 1000000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#claude-fable-5"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "perplexity-fast",
+    "slug": "perplexity-fast",
+    "name": "Perplexity Sonar Fast Search",
+    "provider": "Perplexity",
+    "context_length": 128000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#perplexity-fast"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "perplexity-high",
+    "slug": "perplexity-high",
+    "name": "Perplexity Sonar High-Context Search",
+    "provider": "Perplexity",
+    "context_length": 128000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#perplexity-high"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "perplexity",
+    "slug": "perplexity",
+    "name": "Perplexity Sonar Pro",
+    "provider": "Perplexity",
+    "context_length": 200000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#perplexity"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "perplexity-reasoning",
+    "slug": "perplexity-reasoning",
+    "name": "Perplexity Sonar Reasoning",
+    "provider": "Perplexity",
+    "context_length": 128000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#perplexity-reasoning"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "kimi",
+    "slug": "kimi",
+    "name": "Moonshot Kimi K2.6",
+    "provider": "Moonshot AI",
+    "context_length": 262000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#kimi"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "kimi-code",
+    "slug": "kimi-code",
+    "name": "Moonshot Kimi K2.7 Code",
+    "provider": "Moonshot AI",
+    "context_length": 262144,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#kimi-code"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "laguna",
+    "slug": "laguna",
+    "name": "Laguna S 2.1",
+    "provider": "Poolside",
+    "context_length": 1048576,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#laguna"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "longcat",
+    "slug": "longcat",
+    "name": "LongCat 2.0",
+    "provider": "Meituan",
+    "context_length": 1048576,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#longcat"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "nemotron",
+    "slug": "nemotron",
+    "name": "NVIDIA Nemotron 3 Ultra",
+    "provider": "NVIDIA",
+    "context_length": 262144,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#nemotron"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "mimo-v2.5",
+    "slug": "mimo-v2-5",
+    "name": "MiMo V2.5",
+    "provider": "Xiaomi",
+    "context_length": 1048576,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#mimo-v2-5"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "mimo-v2.5-pro",
+    "slug": "mimo-v2-5-pro",
+    "name": "MiMo V2.5 Pro",
+    "provider": "Xiaomi",
+    "context_length": 1048576,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#mimo-v2-5-pro"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "gemini-large",
+    "slug": "gemini-large",
+    "name": "Gemini 3.1 Pro",
+    "provider": "Google",
+    "context_length": 1048576,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#gemini-large"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "nova-fast",
+    "slug": "nova-fast",
+    "name": "Nova Micro",
+    "provider": "Amazon",
+    "context_length": 128000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#nova-fast"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "nova",
+    "slug": "nova",
+    "name": "Nova 2 Lite",
+    "provider": "Amazon",
+    "context_length": 1048576,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#nova"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "glm",
+    "slug": "glm",
+    "name": "Z.ai GLM-5.2",
+    "provider": "Z.ai",
+    "context_length": 1048576,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#glm"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "llama",
+    "slug": "llama",
+    "name": "Meta Llama 3.3 70B",
+    "provider": "Meta",
+    "context_length": 131072,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#llama"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "llama-maverick",
+    "slug": "llama-maverick",
+    "name": "Meta Llama 4 Maverick",
+    "provider": "Meta",
+    "context_length": 1048576,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#llama-maverick"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "llama-scout",
+    "slug": "llama-scout",
+    "name": "Meta Llama 4 Scout",
+    "provider": "Meta",
+    "context_length": 327680,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#llama-scout"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "minimax",
+    "slug": "minimax",
+    "name": "MiniMax M3",
+    "provider": "MiniMax",
+    "context_length": 524288,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#minimax"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "muse-spark-1.1",
+    "slug": "muse-spark-1-1",
+    "name": "Muse Spark 1.1",
+    "provider": "Meta",
+    "context_length": 1048576,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#muse-spark-1-1"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "mistral-large",
+    "slug": "mistral-large",
+    "name": "Mistral Large 3",
+    "provider": "Mistral",
+    "context_length": 256000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#mistral-large"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "qwen-coder-large",
+    "slug": "qwen-coder-large",
+    "name": "Qwen3 Coder Next",
+    "provider": "Qwen",
+    "context_length": 262144,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#qwen-coder-large"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "qwen-large",
+    "slug": "qwen-large",
+    "name": "Qwen3.7 Plus",
+    "provider": "Qwen",
+    "context_length": 1000000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#qwen-large"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "qwen3.7-max",
+    "slug": "qwen3-7-max",
+    "name": "Qwen3.7 Max",
+    "provider": "Qwen",
+    "context_length": 1000000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#qwen3-7-max"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "qwen3.7-flash",
+    "slug": "qwen3-7-flash",
+    "name": "Qwen3.7 Flash",
+    "provider": "Qwen",
+    "context_length": 1000000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#qwen3-7-flash"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "qwen-vision",
+    "slug": "qwen-vision",
+    "name": "Qwen3 VL 30B A3B Instruct",
+    "provider": "Qwen",
+    "context_length": 131072,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#qwen-vision"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "qwen-vision-pro",
+    "slug": "qwen-vision-pro",
+    "name": "Qwen3 VL 235B A22B Thinking",
+    "provider": "Qwen",
+    "context_length": 262144,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#qwen-vision-pro"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "step-flash",
+    "slug": "step-flash",
+    "name": "StepFun Step 3.7 Flash",
+    "provider": "StepFun",
+    "context_length": 256000,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#step-flash"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "step-3.5-flash",
+    "slug": "step-3-5-flash",
+    "name": "StepFun Step 3.5 Flash",
+    "provider": "StepFun",
+    "context_length": 262144,
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#step-3-5-flash"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "qwen-safety",
+    "slug": "qwen-safety",
+    "name": "Qwen3Guard 8B",
+    "provider": "Qwen",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#qwen-safety"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "voodoohop/anyvm-deepseek-chat",
+    "slug": "voodoohop-anyvm-deepseek-chat",
+    "name": "DeepSeek Chat via AnyVM",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#voodoohop-anyvm-deepseek-chat"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "voodoohop/airforce-qwen3-max",
+    "slug": "voodoohop-airforce-qwen3-max",
+    "name": "Qwen3 Max via Airforce",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#voodoohop-airforce-qwen3-max"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "voodoohop/airforce-doubao-pro",
+    "slug": "voodoohop-airforce-doubao-pro",
+    "name": "Doubao Seed 2.0 Pro via Airforce",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#voodoohop-airforce-doubao-pro"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "voodoohop/airforce-grok-4-fast",
+    "slug": "voodoohop-airforce-grok-4-fast",
+    "name": "Grok 4 Fast via Airforce",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#voodoohop-airforce-grok-4-fast"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "tomdacatto/ezra",
+    "slug": "tomdacatto-ezra",
+    "name": "Ezra (Gemini 3.1 Flash Lite)",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#tomdacatto-ezra"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "MarcosFRG/gemma-4-31b",
+    "slug": "MarcosFRG-gemma-4-31b",
+    "name": "Gemma 4 31B via JankRouter",
+    "provider": "Community",
+    "parameters": "31B",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#MarcosFRG-gemma-4-31b"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "MarcosFRG/deepseek-v4-flash",
+    "slug": "MarcosFRG-deepseek-v4-flash",
+    "name": "DeepSeek V4 Flash (Legacy) via JankRouter",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#MarcosFRG-deepseek-v4-flash"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "MarcosFRG/gemini-2.5-flash-lite",
+    "slug": "MarcosFRG-gemini-2-5-flash-lite",
+    "name": "Gemini 2.5 Flash Lite via JankRouter",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#MarcosFRG-gemini-2-5-flash-lite"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "MarcosFRG/deepseek-v4-pro",
+    "slug": "MarcosFRG-deepseek-v4-pro",
+    "name": "DeepSeek V4 Pro via JankRouter",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#MarcosFRG-deepseek-v4-pro"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "sharktide/inferenceport-ai-command-r-plus",
+    "slug": "sharktide-inferenceport-ai-command-r-plus",
+    "name": "Cohere Command R+",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#sharktide-inferenceport-ai-command-r-plus"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "sharktide/inferenceport-ai-mimo-v2.5",
+    "slug": "sharktide-inferenceport-ai-mimo-v2-5",
+    "name": "MiMo V2.5",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#sharktide-inferenceport-ai-mimo-v2-5"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "MarcosFRG/gemini-3-flash-preview",
+    "slug": "MarcosFRG-gemini-3-flash-preview",
+    "name": "Gemini 3 Flash via JankRouter",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#MarcosFRG-gemini-3-flash-preview"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "morriszdweck/mercury-cheap",
+    "slug": "morriszdweck-mercury-cheap",
+    "name": "Mercury 2 (Cheap)",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#morriszdweck-mercury-cheap"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "sharktide/inferenceport-ai-gpt-4.1",
+    "slug": "sharktide-inferenceport-ai-gpt-4-1",
+    "name": "OpenAI GPT-4.1",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#sharktide-inferenceport-ai-gpt-4-1"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "Bakhshi7889/gemma-4-31b-it",
+    "slug": "Bakhshi7889-gemma-4-31b-it",
+    "name": "Gemma 4 31B IT",
+    "provider": "Community",
+    "parameters": "31B",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#Bakhshi7889-gemma-4-31b-it"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "morriszdweck/mistral-fat",
+    "slug": "morriszdweck-mistral-fat",
+    "name": "Mistral Le Chaton Fat",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#morriszdweck-mistral-fat"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "MarcosFRG/minimax-m3",
+    "slug": "MarcosFRG-minimax-m3",
+    "name": "MiniMax M3 via JankRouter",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#MarcosFRG-minimax-m3"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "mikl-shortcuts/ministral-3",
+    "slug": "mikl-shortcuts-ministral-3",
+    "name": "Ministral 3 14B",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#mikl-shortcuts-ministral-3"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "MarcosFRG/mimo-v2.5",
+    "slug": "MarcosFRG-mimo-v2-5",
+    "name": "MiMo V2.5 via JankRouter",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#MarcosFRG-mimo-v2-5"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "MarcosFRG/gemma-3-27b",
+    "slug": "MarcosFRG-gemma-3-27b",
+    "name": "Gemma 3 27B via JankRouter",
+    "provider": "Community",
+    "parameters": "27B",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#MarcosFRG-gemma-3-27b"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "MarcosFRG/gemini-3.1-flash-lite",
+    "slug": "MarcosFRG-gemini-3-1-flash-lite",
+    "name": "Gemini 3.1 Flash Lite via JankRouter",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#MarcosFRG-gemini-3-1-flash-lite"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "vendouple/deepseek-v4",
+    "slug": "vendouple-deepseek-v4",
+    "name": "DeepSeek V4 Flash",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#vendouple-deepseek-v4"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "Catniti/agnes-2.0-flash",
+    "slug": "Catniti-agnes-2-0-flash",
+    "name": "Agnes 2.0 Flash",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#Catniti-agnes-2-0-flash"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "vendouple/deepseek-v4-pro",
+    "slug": "vendouple-deepseek-v4-pro",
+    "name": "DeepSeek V4 Pro",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#vendouple-deepseek-v4-pro"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "Catniti/gpt-oss-120b",
+    "slug": "Catniti-gpt-oss-120b",
+    "name": "GPT-OSS 120B",
+    "provider": "Community",
+    "parameters": "120B",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#Catniti-gpt-oss-120b"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "solarnode-developement/glm-5.2-cheap",
+    "slug": "solarnode-developement-glm-5-2-cheap",
+    "name": "GLM 5.2 (Very Cheap)",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#solarnode-developement-glm-5-2-cheap"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "MarcosFRG/glm-5.2",
+    "slug": "MarcosFRG-glm-5-2",
+    "name": "GLM 5.2 via JankRouter",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#MarcosFRG-glm-5-2"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "Minor-fun/gemma-4-31B-it",
+    "slug": "Minor-fun-gemma-4-31B-it",
+    "name": "Gemma 4 31B IT (No Thinking)",
+    "provider": "Community",
+    "parameters": "31B",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#Minor-fun-gemma-4-31B-it"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "Catniti/glm-4.7",
+    "slug": "Catniti-glm-4-7",
+    "name": "GLM 4.7",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#Catniti-glm-4-7"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "sharktide/inferenceport-ai-kimi-k2.7-code",
+    "slug": "sharktide-inferenceport-ai-kimi-k2-7-code",
+    "name": "Kimi K2.7 Code",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#sharktide-inferenceport-ai-kimi-k2-7-code"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "sharktide/inferenceport-ai-minimax-m3",
+    "slug": "sharktide-inferenceport-ai-minimax-m3",
+    "name": "MiniMax M3",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#sharktide-inferenceport-ai-minimax-m3"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "sharktide/inferenceport-ai-qwen-3.6-27b",
+    "slug": "sharktide-inferenceport-ai-qwen-3-6-27b",
+    "name": "Qwen 3.6 27B",
+    "provider": "Community",
+    "parameters": "27B",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#sharktide-inferenceport-ai-qwen-3-6-27b"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "sharktide/inferenceport-ai-lightning-text-v2",
+    "slug": "sharktide-inferenceport-ai-lightning-text-v2",
+    "name": "Lightning Text V2 (Router)",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#sharktide-inferenceport-ai-lightning-text-v2"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "tomdacatto/gemma-4-31b-fast",
+    "slug": "tomdacatto-gemma-4-31b-fast",
+    "name": "Gemma 4 31B (Ultra Fast)",
+    "provider": "Community",
+    "parameters": "31B",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#tomdacatto-gemma-4-31b-fast"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "vendouple/nemotron-3-ultra:free",
+    "slug": "vendouple-nemotron-3-ultra-free",
+    "name": "Nemotron 3 Ultra (Free)",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#vendouple-nemotron-3-ultra-free"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "timemachine-studio/mercury2",
+    "slug": "timemachine-studio-mercury2",
+    "name": "Mercury 2 (~300 tok/s)",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#timemachine-studio-mercury2"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "vendouple/deepseek-v3.2",
+    "slug": "vendouple-deepseek-v3-2",
+    "name": "DeepSeek V3.2",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#vendouple-deepseek-v3-2"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "vendouple/kimi-k2.6",
+    "slug": "vendouple-kimi-k2-6",
+    "name": "Kimi K2.6",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#vendouple-kimi-k2-6"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "timemachine-studio/minimax-m3",
+    "slug": "timemachine-studio-minimax-m3",
+    "name": "MiniMax M3 (Cheap)",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#timemachine-studio-minimax-m3"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "YoannDev90/diffusiongemma-26b-a4b-it:free",
+    "slug": "YoannDev90-diffusiongemma-26b-a4b-it-free",
+    "name": "DiffusionGemma 26b A4b",
+    "provider": "Community",
+    "parameters": "26B",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#YoannDev90-diffusiongemma-26b-a4b-it-free"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "CloudCompile/afforda-claude-haiku-4.5",
+    "slug": "CloudCompile-afforda-claude-haiku-4-5",
+    "name": "Claude Haiku 4.5 (Cheap)",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#CloudCompile-afforda-claude-haiku-4-5"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "sharktide/inferenceport.ai-gpt-oss-20b",
+    "slug": "sharktide-inferenceport-ai-gpt-oss-20b",
+    "name": "GPT-OSS 20B",
+    "provider": "Community",
+    "parameters": "20B",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#sharktide-inferenceport-ai-gpt-oss-20b"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "CloudCompile/agnes-2.0-flash",
+    "slug": "CloudCompile-agnes-2-0-flash",
+    "name": "Agnes 2.0 Flash",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#CloudCompile-agnes-2-0-flash"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "Minor-fun/deepseek-v3.2",
+    "slug": "Minor-fun-deepseek-v3-2",
+    "name": "DeepSeek V3.2",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#Minor-fun-deepseek-v3-2"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "sharktide/inferenceport-ai-codestral-2508",
+    "slug": "sharktide-inferenceport-ai-codestral-2508",
+    "name": "Codestral 25.08",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#sharktide-inferenceport-ai-codestral-2508"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "vendouple/kimi-k3:s2",
+    "slug": "vendouple-kimi-k3-s2",
+    "name": "Kimi K3 (Daily Limit)",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#vendouple-kimi-k3-s2"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "vendouple/gemma-4-31b-sdft-heretic-rp",
+    "slug": "vendouple-gemma-4-31b-sdft-heretic-rp",
+    "name": "Gemma 4 RP (20K, Daily Limit)",
+    "provider": "Community",
+    "parameters": "31B",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#vendouple-gemma-4-31b-sdft-heretic-rp"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "sharktide/inferenceport-ai-gemini-2.5-flash",
+    "slug": "sharktide-inferenceport-ai-gemini-2-5-flash",
+    "name": "Gemini 2.5 Flash",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#sharktide-inferenceport-ai-gemini-2-5-flash"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "Catniti/openai-fast",
+    "slug": "Catniti-openai-fast",
+    "name": "OpenAI Fast",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#Catniti-openai-fast"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "Catniti/claude-sonnet-5",
+    "slug": "Catniti-claude-sonnet-5",
+    "name": "Claude Sonnet 5",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#Catniti-claude-sonnet-5"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "Catniti/auto-router-1",
+    "slug": "Catniti-auto-router-1",
+    "name": "Auto Router 1",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#Catniti-auto-router-1"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "Catniti/gemma-4-31b",
+    "slug": "Catniti-gemma-4-31b",
+    "name": "Gemma 4 31B",
+    "provider": "Community",
+    "parameters": "31B",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#Catniti-gemma-4-31b"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "CloudCompile/grok-4.5",
+    "slug": "CloudCompile-grok-4-5",
+    "name": "Grok 4.5",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#CloudCompile-grok-4-5"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "Catniti/deepseek-v4-flash",
+    "slug": "Catniti-deepseek-v4-flash",
+    "name": "DeepSeek V4 Flash",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#Catniti-deepseek-v4-flash"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "MarcosFRG/glm-4.6v-flash",
+    "slug": "MarcosFRG-glm-4-6v-flash",
+    "name": "GLM 4.6V Flash via JankRouter",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#MarcosFRG-glm-4-6v-flash"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "MarcosFRG/north-mini-code",
+    "slug": "MarcosFRG-north-mini-code",
+    "name": "North Mini Code via JankRouter",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#MarcosFRG-north-mini-code"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "vendouple/claude-opus-4-8",
+    "slug": "vendouple-claude-opus-4-8",
+    "name": "Claude Opus 4.8",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#vendouple-claude-opus-4-8"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "vendouple/qwen3.8-max-preview",
+    "slug": "vendouple-qwen3-8-max-preview",
+    "name": "Qwen 3.8 Max Preview",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#vendouple-qwen3-8-max-preview"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "Catniti/glm-4.7-flash",
+    "slug": "Catniti-glm-4-7-flash",
+    "name": "GLM 4.7 Flash",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#Catniti-glm-4-7-flash"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "vendouple/laguna-s-2.1:free",
+    "slug": "vendouple-laguna-s-2-1-free",
+    "name": "Laguna s2.1 (Free)",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#vendouple-laguna-s-2-1-free"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "MarcosFRG/gemini-3.1-pro-preview",
+    "slug": "MarcosFRG-gemini-3-1-pro-preview",
+    "name": "Gemini 3.1 Pro via JankRouter",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#MarcosFRG-gemini-3-1-pro-preview"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "Catniti/command-r-plus",
+    "slug": "Catniti-command-r-plus",
+    "name": "Command R+",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#Catniti-command-r-plus"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "Lorodn4x/gpt-5.6-terra",
+    "slug": "Lorodn4x-gpt-5-6-terra",
+    "name": "GPT-5.6 Terra",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#Lorodn4x-gpt-5-6-terra"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "Lorodn4x/qwen3.7-max",
+    "slug": "Lorodn4x-qwen3-7-max",
+    "name": "Qwen 3.7 Max [Alpha]",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#Lorodn4x-qwen3-7-max"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "Lorodn4x/minimax-m3",
+    "slug": "Lorodn4x-minimax-m3",
+    "name": "MiniMax M3",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#Lorodn4x-minimax-m3"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "tomdacatto/ling-3.0-flash",
+    "slug": "tomdacatto-ling-3-0-flash",
+    "name": "Ling 3.0 flash",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#tomdacatto-ling-3-0-flash"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "vendouple/gpt-5.5",
+    "slug": "vendouple-gpt-5-5",
+    "name": "GPT 5.5 (stable)",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#vendouple-gpt-5-5"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "vendouple/kimi-k3",
+    "slug": "vendouple-kimi-k3",
+    "name": "Kimi K3 (Read Desc)",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#vendouple-kimi-k3"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "voodoohop/weaver",
+    "slug": "voodoohop-weaver",
+    "name": "Weaver",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#voodoohop-weaver"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "YoannDev90/laguna-s-2.1:free",
+    "slug": "YoannDev90-laguna-s-2-1-free",
+    "name": "Laguna S 2.1",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#YoannDev90-laguna-s-2-1-free"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "Catniti/qwen3.7-flash",
+    "slug": "Catniti-qwen3-7-flash",
+    "name": "Qwen3.7 flash",
+    "provider": "Community",
+    "tags": [
+      "text"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#Catniti-qwen3-7-flash"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "gpt-realtime-2.1",
+    "slug": "gpt-realtime-2-1",
+    "name": "GPT Realtime 2.1",
+    "provider": "OpenAI",
+    "context_length": 32000,
+    "tags": [
+      "realtime"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#gpt-realtime-2-1"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "gpt-realtime-2.1-mini",
+    "slug": "gpt-realtime-2-1-mini",
+    "name": "GPT Realtime 2.1 Mini",
+    "provider": "OpenAI",
+    "context_length": 128000,
+    "tags": [
+      "realtime"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#gpt-realtime-2-1-mini"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "gpt-realtime-2",
+    "slug": "gpt-realtime-2",
+    "name": "GPT Realtime 2",
+    "provider": "OpenAI",
+    "context_length": 128000,
+    "tags": [
+      "realtime"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#gpt-realtime-2"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "whisper",
+    "slug": "whisper",
+    "name": "Whisper Large V3",
+    "provider": "OpenAI",
+    "tags": [
+      "audio"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#whisper"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "scribe",
+    "slug": "scribe",
+    "name": "Scribe v2",
+    "provider": "ElevenLabs",
+    "tags": [
+      "audio"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#scribe"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "universal-2",
+    "slug": "universal-2",
+    "name": "AssemblyAI Universal-2",
+    "provider": "AssemblyAI",
+    "tags": [
+      "audio"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#universal-2"
+  },
+  {
+    "source": "pollinations",
+    "api_name": "universal-3.5-pro",
+    "slug": "universal-3-5-pro",
+    "name": "AssemblyAI Universal-3.5 Pro",
+    "provider": "AssemblyAI",
+    "tags": [
+      "audio"
+    ],
+    "free": true,
+    "url": "https://gen.pollinations.ai/models#universal-3-5-pro"
+  },
+  {
+    "source": "requesty",
+    "api_name": "mistral/leanstral-1-5",
+    "slug": "mistral/leanstral-1-5",
+    "name": "mistral/leanstral-1-5",
+    "provider": "mistral",
+    "context_length": 262144,
+    "free": true,
+    "url": "https://www.requesty.ai/models/mistral-leanstral-1-5"
+  },
+  {
+    "source": "requesty",
+    "api_name": "poolside/laguna-xs.2",
+    "slug": "poolside/laguna-xs.2",
+    "name": "poolside/laguna-xs.2",
+    "provider": "poolside",
+    "context_length": 32768,
+    "free": true,
+    "url": "https://www.requesty.ai/models/poolside-laguna-xs.2"
+  },
+  {
+    "source": "requesty",
+    "api_name": "poolside/laguna-m.1",
+    "slug": "poolside/laguna-m.1",
+    "name": "poolside/laguna-m.1",
+    "provider": "poolside",
+    "context_length": 32768,
+    "free": true,
+    "url": "https://www.requesty.ai/models/poolside-laguna-m.1"
+  }
+]
